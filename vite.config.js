@@ -23,7 +23,6 @@ export default defineConfig(({ mode }) => {
         input: {
           main: resolve(__dirname, 'index.html'),
           careers: resolve(__dirname, 'careers/index.html'),
-          admin: resolve(__dirname, 'admin.html'),
         },
       },
     },
